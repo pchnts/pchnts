@@ -1,8 +1,7 @@
 - 👋 Hi, I’m Anica
 - 👀 I’m interested in Network and Software Engineering
 - 🌱 I’m currently learning Google Cloud 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ... 
+- 💞️ I’m looking to collaborate on .... 
 - 😄 Pronouns: Her 
 - ⚡ Fun fact: I'm an ambivert
 
